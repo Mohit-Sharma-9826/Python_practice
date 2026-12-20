@@ -69,11 +69,11 @@ sem3 = {
     "DS & AI": 3,
     "AI": 3,
     "DM": 3,
-    "DE Lab": 2,
-    "ADS Lab": 2,
-    "DBMS Lab": 2,
-    "DS & AI Lab": 2,
-    "Constitution of India": 2
+    "DE Lab": 1,
+    "ADS Lab": 1,
+    "DBMS Lab": 1,
+    "DS & AI Lab": 1,
+    "Constitution of India": 0
 }
 sem4 = {
     "OS": 3,
@@ -82,10 +82,10 @@ sem4 = {
     "DAA": 3,
     "COA": 3,
     "CN": 3,
-    "OS Lab": 2,
-    "JAVA LAB": 2,
-    "DAA Lab": 2,
-    "R Lab": 2
+    "OS Lab": 1,
+    "JAVA LAB": 1,
+    "DAA Lab": 1,
+    "R Lab": 1
 }
 
 semesters = [sem1, sem2, sem3, sem4]
